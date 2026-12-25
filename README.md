@@ -35,8 +35,8 @@ sudo apt install -y build-essential cmake flex bison libreadline-dev git
 ## 编译
 
 ```bash
-git clone --recurse-submodules https://github.com/tangyf07/Tangyf-rubcase-lab.git
-cd Tangyf-rubcase-lab
+git clone --recurse-submodules https://github.com/tangyf07/RucBaseLab.git
+cd RucBaseLab
 mkdir build && cd build
 cmake ..
 make -j
@@ -83,5 +83,4 @@ make b_plus_tree_insert_test
 
 ## 说明
 
-- 仓库名 `Tangyf-rubcase-lab` 是历史拼写（应为 RucBase）。GitHub 上 Settings → Rename 可改成 `Tangyf-rucbase-lab`，旧链接会自动跳转。
 - 框架版权与实验设计属于 RUCBase 教学团队；本仓库只包含个人实验实现。
